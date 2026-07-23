@@ -45,8 +45,7 @@ def main():
 
     print("-" * 32)
     print(f"{'TOTAL':<12}        R$ {total_geral:>9.2f}")
-    print(f"\n🏆 Produto mais vendido: {mais_vendido} ({maior_quantidade} unidades)")
+    print(f"\n Produto mais vendido: {mais_vendido} ({maior_quantidade} unidades)")
 
 
-if __name__ == "__main__":
-    main()
+
