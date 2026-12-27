@@ -5,7 +5,12 @@ e salva o resultado em CSV.
 
 Instalação:
     pip install requests beautifulsoup4
-"""
+
+Tranformar em arquivo executavel
+pyinstaller --onefile -w nome_arquivo.py
+-w e opcional, apenas se precisar abrir uma pagina
+""" 
+
 import csv
 import os
 import re
